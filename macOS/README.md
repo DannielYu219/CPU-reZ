@@ -1,4 +1,4 @@
-# CPU-reZ for macOS
+# CPU-reZ-macOS
 
 原生 AppKit 硬件查看器和跑分界面。窗口采用横向标签、分组读数和底部工具栏，支持浅色和深色外观。沿用本项目 AGPL-3.0 许可；这是社区实现，非 CPUID 官方产品。
 

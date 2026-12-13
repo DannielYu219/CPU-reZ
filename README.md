@@ -6,7 +6,7 @@ CPU-Z for Windows ARM64（`cpuz_arm64.exe` v1.06，Bench v17.01.64）的 Benchma
 跨平台重写：2D simplex procedural-map fBm 内核、多核调度、计时计分、参考表，以及
 NEON 4-wide 与 SME streaming-SVE 双后端。
 
-## macOS 图形版
+## CPU-reZ-macOS 图形版
 
 从仓库根目录执行 `sh macOS/build.sh`，然后打开 `build/CPU-reZ.app`。
 macOS 14 及以上，支持 Apple silicon 和 Intel。八个分页提供处理器、缓存、主板、内存、
@@ -83,7 +83,7 @@ AGPL-3.0（见 `LICENSE`）。逆向手法与数值仅用于互操作/研究目�
 
 ## English summary
 
-The optional [macOS app](macOS/README.md) adds a native, tabbed hardware inspector
+[CPU-reZ-macOS](macOS/README.md) adds a native, tabbed hardware inspector
 and benchmark for Apple silicon and Intel Macs. Build from the repository root with
 `sh macOS/build.sh`. It uses the existing NEON or scalar kernel without requiring SME.
 
